@@ -1,0 +1,1 @@
+{ "name": "token-saver", "version": "0.6.1", "description": "Saves tokens: trims noisy tool output (full copy kept on disk), blocks bulky reads, routes reading to Haiku and coding to Sonnet.", "license": "MIT" }

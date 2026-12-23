@@ -1,0 +1,5 @@
+{
+  "name": "claude-token-saver",
+  "owner": { "name": "NamNguyen3004" },
+  "plugins": [{ "name": "token-saver", "source": "./" }]
+}
