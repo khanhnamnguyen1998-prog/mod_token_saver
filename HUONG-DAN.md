@@ -6,7 +6,7 @@
 
 ## 1. Cài đặt (làm 1 lần cho mỗi máy)
 
-**Bước 1. Đăng nhập GitHub.** Repo này để riêng tư nên bắt buộc phải đăng nhập:
+**Bước 1. Đăng nhập GitHub.** Chỉ cần khi repo để riêng tư; repo công khai thì bỏ qua bước này:
 
 ```bash
 gh auth login
@@ -16,7 +16,7 @@ gh auth setup-git
 **Bước 2. Cài mod.** Trong Claude Code, gõ:
 
 ```
-/plugin install token-saver --marketplace NamNguyen3004/claude-token-saver
+/plugin install token-saver --marketplace khanhnamnguyen1998-prog/mod_token_saver
 ```
 
 - Khi hỏi `Add marketplace?`, gõ `y`.
